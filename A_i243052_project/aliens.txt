@@ -1,0 +1,8 @@
+Grax Basic 90 35 25 None
+Ravor Hunter 110 45 40 CriticalStrike
+Zylox Elite 150 60 50 PoisonSpit
+Morvax Boss 200 75 60 NeuroShock
+Scree Basic 80 32 20 None
+Talrex Hunter 120 42 35 CriticalStrike
+Velgor Elite 160 58 55 PoisonSpit
+Karnox Boss 190 72 60 NeuroShock
